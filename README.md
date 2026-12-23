@@ -1,7 +1,7 @@
 # FiniteVolumeMethod1D
 
-[![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://docs.sciml.ai/FiniteVolumeMethod1D/stable/)
-[![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://docs.sciml.ai/FiniteVolumeMethod1D/dev/)
+[![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://SciML.github.io/FiniteVolumeMethod1D.jl/stable/)
+[![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://SciML.github.io/FiniteVolumeMethod1D.jl/dev/)
 [![Build Status](https://github.com/SciML/FiniteVolumeMethod1D.jl/actions/workflows/Tests.yml/badge.svg?branch=main)](https://github.com/SciML/FiniteVolumeMethod1D.jl/actions/workflows/Tests.yml?query=branch%3Amain)
 [![Coverage](https://codecov.io/gh/SciML/FiniteVolumeMethod1D.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/SciML/FiniteVolumeMethod1D.jl)
 [![DOI](https://zenodo.org/badge/648601161.svg)](https://zenodo.org/badge/latestdoi/648601161)
