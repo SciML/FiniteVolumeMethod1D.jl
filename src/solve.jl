@@ -19,7 +19,7 @@ function SciMLBase.ODEProblem(
     return ode_problem
 end
 
-@inline function lhs_dirichlet(prob, has_saveat = true)
+@inline function lhs_dirichlet(prob, has_saveat)
     cb = let is_dir = is_dirichlet(prob.boundary_conditions.lhs), has_sv = has_saveat
         condition = (u, t, integrator) -> is_dir
         DiscreteCallback(
@@ -30,7 +30,7 @@ end
     end
     return cb
 end
-@inline function rhs_dirichlet(prob, has_saveat = true)
+@inline function rhs_dirichlet(prob, has_saveat)
     cb = let is_dir = is_dirichlet(prob.boundary_conditions.rhs), has_sv = has_saveat
         condition = (u, t, integrator) -> is_dir
         DiscreteCallback(
